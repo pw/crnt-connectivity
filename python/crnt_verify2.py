@@ -6,8 +6,10 @@ root-pair-incidence proof, generalizing Feliu-Telek), connectivity of M is PUREL
 
   * a sign-orthant is OCCUPIED  iff its sign vector has >= 2 sign changes (Descartes bound, achievable);
   * two occupied orthants are CONNECTED through a shared stratum iff dropping the coordinates in which
-    they differ leaves a sign vector with >= 2 sign changes (then a stratum point has >=2 simple
-    positive roots, and perturbing the dropped coords to either sign keeps them -- a real path).
+    they differ leaves a sign vector with >= 2 sign changes (then the stratum region is nonempty and
+    contains a point whose polynomial alternates in sign at three positive points; that alternation
+    survives small perturbations of the dropped coordinates to either sign -- a real path; see the
+    paper's "alternation triple" lemma).
 
 Components of that orthant graph = components of M. No floating point, no sampling artifacts.
 A signature with s sources and b mixed ('*') sources needs >= s+b directed reactions, so

@@ -41,6 +41,7 @@ lean/     Lean 4 + Mathlib formalization of the analytic core (Lemma 1)
 | file | what it is |
 |---|---|
 | `crnt_verify2.py` | **canonical** verifier: the exact orthant-graph enumeration. Tests the two controls, then all 275 sign signatures with `s = 3..6`, `s+b ≤ 6`; prints the unique disconnected signature and `r* = 6`. |
+| `crnt_classify_check.py` | **exhaustive** check of the classification theorem: for EVERY signature in {+,-,0}^s (not only those realizable with few reactions), confirms (a) two occupied patterns differing in one coordinate are always adjacent and (b) the orthant graph is connected except for s=3, (0,0,0). `python3 python/crnt_classify_check.py 10` runs s=1..10 (78,732 signatures, ~90 s); exit 1 on any counterexample. |
 | `crnt_lab.py` | exact Sturm root-counting oracle for `f_κ`, calibrated on the McClure–Shiu disconnected example `G*`. |
 | `crnt_probe_r4.py` | direct probe of the `r = 4` case. |
 | `crnt_diag.py` | diagnostics / scratch checks. |
